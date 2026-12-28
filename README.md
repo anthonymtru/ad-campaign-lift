@@ -26,6 +26,11 @@ An A/B test analysis of an online ad campaign against a public service announcem
 
 ![Lift by exposure](figures/02_lift_by_exposure.png)
 
+## Slide decks
+
+- [What happened](slides/what-happened.pdf): the question, the data, the results and the recommendation, in plain language (7 slides).
+- [How I analyzed it](slides/how-i-analyzed-it.pdf): the data checks, tests, power check, segment cuts and caveats, step by step (8 slides).
+
 ## What the analysis covers
 
 - **Data checks:** schema, missing values, duplicate users, value ranges, and balance between groups on exposure, peak day and peak hour.
@@ -62,6 +67,7 @@ jupyter notebook notebooks/ad_campaign_lift.ipynb
 notebooks/ad_campaign_lift.ipynb   full analysis, executed with outputs
 scripts/download_data.py           fetches the dataset into data/raw/
 figures/                           charts used in this README
+slides/                            slide decks (PDF)
 requirements.txt                   Python dependencies
 ```
 
